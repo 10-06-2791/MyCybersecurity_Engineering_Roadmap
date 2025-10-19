@@ -1,0 +1,12 @@
+{
+ "ssh_bruteforce_kibana": {
+   "description": "Search for >5 failed SSH auth attempts in 5m",
+   "query": "message:*Failed*password* AND (program:sshd OR process:sshd) ",
+   "threshold": { "count": 5, "minutes": 5 }
+ },
+ "nc_listener": {
+   "description": "Detect netcat listeners or nc -l usage in logs",
+   "query": "message:*nc* -l* OR message:*nc -lnvp* OR message:*listening on*",
+   "threshold": { "count": 1, "minutes": 1 }
+ }
+}

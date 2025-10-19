@@ -1,0 +1,60 @@
+==================================================
+Day 29 – Endpoint & Anomaly Detection Workflow
+==================================================
+
+📅 Date/Time of Lab:
+Thur. September 4, 2025 6:54 P.M.
+
+🖥️ Environment:
+- Attacker: Kali Linux (192.168.56.101)
+- Victim: Metasploitable2 (192.168.56.102)
+
+==================================================
+1. Detect
+==================================================
+- Suspicious activity flagged in `/var/log/auth.log`:
+  • Multiple failed SSH login attempts for user "msfadmin"
+  • Eventual successful login from the same remote IP
+- Indicators of compromise:
+  • Repeated brute force behavior
+  • Unauthorized successful authentication
+
+==================================================
+2. Investigate
+==================================================
+- Validated anomalies by reviewing:
+  • `auth.log` (login failures/successes)
+  • `syslog` (system processes, CRON noise)
+- Distinguished legitimate system activity (CRON jobs) vs. attacker-driven events.
+- Confirmed Hydra tool behavior (short-lived, repeated session attempts).
+
+==================================================
+3. Respond
+==================================================
+- Immediate containment actions (if enterprise environment):
+  • Isolate compromised endpoint
+  • Block source IP in firewall/IPS
+  • Reset/rotate credentials for "msfadmin"
+- Recovery actions:
+  • Run malware/EDR scan on endpoint
+  • Check for persistence (cron jobs, new SSH keys, hidden processes)
+  • Review lateral movement attempts
+
+==================================================
+4. Report
+==================================================
+- Documented attack timeline:
+  • Time of brute force attempts
+  • Successful compromise event
+  • Session lifecycle
+- Delivered findings and recommended mitigations:
+  • Enforce account lockout after failed login attempts
+  • Deploy MFA for privileged accounts
+  • Monitor logs centrally via SIEM/EDR
+
+==================================================
+5. Lessons Learned
+==================================================
+- Manual log review identifies anomalies but is slow and noisy.
+- Automated endpoint detection (EDR) and anomaly detection systems reduce dwell time.
+- Strong password policies and lockout thresholds can prevent brute-force compromises.

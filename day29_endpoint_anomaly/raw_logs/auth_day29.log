@@ -1,0 +1,258 @@
+Jul 30 16:04:04 metasploitable sshd[4083]: Server listening on :: port 22.
+Jul 30 16:04:04 metasploitable sshd[4083]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+Jul 30 16:04:41 metasploitable login[4606]: pam_unix(login:session): session opened for user msfadmin by LOGIN(uid=0)
+Jul 30 16:05:02 metasploitable sshd[4083]: Received SIGHUP; restarting.
+Jul 30 16:05:02 metasploitable sshd[4732]: Server listening on :: port 22.
+Jul 30 16:05:02 metasploitable sshd[4732]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+Jul 30 16:09:01 metasploitable CRON[4763]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 16:09:01 metasploitable CRON[4763]: pam_unix(cron:session): session closed for user root
+Jul 30 16:16:38 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/sbin/ifconfig eth0 192.168.100.20 netmask 255.255.255.0 up
+Jul 30 16:16:38 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+Jul 30 16:16:38 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+Jul 30 16:17:01 metasploitable CRON[4797]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 16:17:01 metasploitable CRON[4797]: pam_unix(cron:session): session closed for user root
+Jul 30 16:22:42 metasploitable sshd[4817]: Did not receive identification string from 192.168.100.10
+Jul 30 16:22:48 metasploitable rlogind[4827]: Connection from 192.168.100.10 on illegal port
+Jul 30 16:39:01 metasploitable CRON[4910]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 16:39:01 metasploitable CRON[4910]: pam_unix(cron:session): session closed for user root
+Jul 30 17:09:01 metasploitable CRON[5002]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 17:09:01 metasploitable CRON[5002]: pam_unix(cron:session): session closed for user root
+Jul 30 17:10:49 metasploitable sshd[4027]: Server listening on :: port 22.
+Jul 30 17:10:49 metasploitable sshd[4027]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+Jul 30 17:11:09 metasploitable login[4549]: pam_unix(login:session): session opened for user msfadmin by LOGIN(uid=0)
+Jul 30 17:11:51 metasploitable sshd[4027]: Received SIGHUP; restarting.
+Jul 30 17:11:51 metasploitable sshd[4677]: Server listening on :: port 22.
+Jul 30 17:11:51 metasploitable sshd[4677]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+Jul 30 17:12:00 metasploitable sudo: pam_unix(sudo:auth): authentication failure; logname=msfadmin uid=0 euid=0 tty=/dev/tty1 ruser= rhost=  user=msfadmin
+Jul 30 17:12:26 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/sbin/ifconfig eth0 192.168.100.20
+Jul 30 17:12:26 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+Jul 30 17:12:26 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+Jul 30 17:13:15 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/usr/bin/apt-get install netmask
+Jul 30 17:13:15 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+Jul 30 17:13:15 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+Jul 30 17:13:49 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/sbin/ifconfig eth0 192.168.100.20 netmask 255.255.255.0 up
+Jul 30 17:13:49 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+Jul 30 17:13:49 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+Jul 30 17:17:01 metasploitable CRON[4732]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 17:17:01 metasploitable CRON[4732]: pam_unix(cron:session): session closed for user root
+Jul 30 17:39:01 metasploitable CRON[4773]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 17:39:01 metasploitable CRON[4773]: pam_unix(cron:session): session closed for user root
+Jul 30 18:09:01 metasploitable CRON[4874]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 18:09:01 metasploitable CRON[4874]: pam_unix(cron:session): session closed for user root
+Jul 30 18:17:01 metasploitable CRON[4907]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 18:17:01 metasploitable CRON[4907]: pam_unix(cron:session): session closed for user root
+Jul 30 18:39:01 metasploitable CRON[4952]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 18:39:01 metasploitable CRON[4952]: pam_unix(cron:session): session closed for user root
+Jul 30 19:09:01 metasploitable CRON[5033]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 19:09:01 metasploitable CRON[5033]: pam_unix(cron:session): session closed for user root
+Jul 30 19:17:01 metasploitable CRON[5077]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 19:17:01 metasploitable CRON[5077]: pam_unix(cron:session): session closed for user root
+Jul 30 19:39:01 metasploitable CRON[5130]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 19:39:01 metasploitable CRON[5130]: pam_unix(cron:session): session closed for user root
+Jul 30 20:02:01 metasploitable CRON[5204]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 20:02:01 metasploitable CRON[5204]: pam_unix(cron:session): session closed for user root
+Jul 30 20:09:01 metasploitable CRON[5219]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 20:09:01 metasploitable CRON[5219]: pam_unix(cron:session): session closed for user root
+Jul 30 20:17:01 metasploitable CRON[5242]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 20:17:01 metasploitable CRON[5242]: pam_unix(cron:session): session closed for user root
+Jul 30 20:38:25 metasploitable sshd[5278]: Accepted password for msfadmin from 192.168.100.10 port 33384 ssh2
+Jul 30 20:38:25 metasploitable sshd[5285]: pam_unix(sshd:session): session opened for user msfadmin by (uid=0)
+Jul 30 20:39:01 metasploitable CRON[5288]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 20:39:01 metasploitable CRON[5288]: pam_unix(cron:session): session closed for user root
+Jul 30 20:42:53 metasploitable sshd[5285]: Received disconnect from 192.168.100.10: 11: disconnected by user
+Jul 30 20:42:53 metasploitable sshd[5285]: pam_unix(sshd:session): session closed for user msfadmin
+Jul 30 20:43:08 metasploitable sshd[5311]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.100.10  user=msfadmin
+Jul 30 20:43:10 metasploitable sshd[5311]: Failed password for msfadmin from 192.168.100.10 port 43672 ssh2
+Jul 30 20:43:16 metasploitable sshd[5311]: Accepted password for msfadmin from 192.168.100.10 port 43672 ssh2
+Jul 30 20:43:16 metasploitable sshd[5313]: pam_unix(sshd:session): session opened for user msfadmin by (uid=0)
+Jul 30 20:43:16 metasploitable sshd[5313]: subsystem request for sftp
+Jul 30 20:43:16 metasploitable sshd[5313]: Received disconnect from 192.168.100.10: 11: disconnected by user
+Jul 30 20:43:16 metasploitable sshd[5313]: pam_unix(sshd:session): session closed for user msfadmin
+Jul 30 20:49:06 metasploitable sshd[5320]: Accepted password for msfadmin from 192.168.100.10 port 33728 ssh2
+Jul 30 20:49:06 metasploitable sshd[5323]: pam_unix(sshd:session): session opened for user msfadmin by (uid=0)
+Jul 30 20:49:06 metasploitable sshd[5323]: subsystem request for sftp
+Jul 30 20:49:06 metasploitable sshd[5323]: Received disconnect from 192.168.100.10: 11: disconnected by user
+Jul 30 20:49:06 metasploitable sshd[5323]: pam_unix(sshd:session): session closed for user msfadmin
+Jul 30 20:50:55 metasploitable sshd[5330]: Accepted password for msfadmin from 192.168.100.10 port 55536 ssh2
+Jul 30 20:50:55 metasploitable sshd[5332]: pam_unix(sshd:session): session opened for user msfadmin by (uid=0)
+Jul 30 20:50:55 metasploitable sshd[5332]: subsystem request for sftp
+Jul 30 20:50:55 metasploitable sshd[5332]: Received disconnect from 192.168.100.10: 11: disconnected by user
+Jul 30 20:50:55 metasploitable sshd[5332]: pam_unix(sshd:session): session closed for user msfadmin
+Jul 30 21:09:01 metasploitable CRON[5384]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 21:09:01 metasploitable CRON[5384]: pam_unix(cron:session): session closed for user root
+Jul 30 21:17:01 metasploitable CRON[5407]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 21:17:01 metasploitable CRON[5407]: pam_unix(cron:session): session closed for user root
+Jul 30 21:39:01 metasploitable CRON[5446]: pam_unix(cron:session): session opened for user root by (uid=0)
+Jul 30 21:39:01 metasploitable CRON[5446]: pam_unix(cron:session): session closed for user root
+Aug 27 19:26:38 metasploitable sshd[4029]: Server listening on :: port 22.
+Aug 27 19:26:38 metasploitable sshd[4029]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+Aug 27 19:28:25 metasploitable sshd[4030]: Server listening on :: port 22.
+Aug 27 19:28:25 metasploitable sshd[4030]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+Aug 27 19:29:27 metasploitable sshd[4030]: Received SIGHUP; restarting.
+Aug 27 19:29:27 metasploitable sshd[4678]: Server listening on :: port 22.
+Aug 27 19:29:27 metasploitable sshd[4678]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+Aug 27 19:29:37 metasploitable login[4552]: pam_unix(login:auth): check pass; user unknown
+Aug 27 19:29:37 metasploitable login[4552]: pam_unix(login:auth): authentication failure; logname=LOGIN uid=0 euid=0 tty=tty1 ruser= rhost= 
+Aug 27 19:29:39 metasploitable login[4552]: FAILED LOGIN (1) on 'tty1' FOR `UNKNOWN', User not known to the underlying authentication module
+Aug 27 19:29:56 metasploitable login[4552]: pam_unix(login:session): session opened for user msfadmin by LOGIN(uid=0)
+Aug 27 19:31:52 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/sbin/ifconfig eth ^[[2~ netmask up
+Aug 27 19:31:52 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+Aug 27 19:31:52 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+Aug 27 19:32:26 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/sbin/ifconfig eth0 192.168.100.20 netmask 255.255.255.0 up
+Aug 27 19:32:26 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+Aug 27 19:32:26 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+Aug 27 19:39:01 metasploitable CRON[4742]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 27 19:39:01 metasploitable CRON[4742]: pam_unix(cron:session): session closed for user root
+Aug 27 20:02:01 metasploitable CRON[4802]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 27 20:02:01 metasploitable CRON[4802]: pam_unix(cron:session): session closed for user root
+Aug 27 20:09:01 metasploitable CRON[4821]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 27 20:09:01 metasploitable CRON[4821]: pam_unix(cron:session): session closed for user root
+Aug 27 20:17:01 metasploitable CRON[4851]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 27 20:17:01 metasploitable CRON[4851]: pam_unix(cron:session): session closed for user root
+Aug 27 20:39:01 metasploitable CRON[4921]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 27 20:39:01 metasploitable CRON[4921]: pam_unix(cron:session): session closed for user root
+Aug 30 12:08:27 metasploitable sshd[4063]: Server listening on :: port 22.
+Aug 30 12:08:27 metasploitable sshd[4063]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+Aug 30 12:08:47 metasploitable login[4584]: pam_unix(login:session): session opened for user msfadmin by LOGIN(uid=0)
+Aug 30 12:09:01 metasploitable CRON[4689]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 12:09:01 metasploitable CRON[4689]: pam_unix(cron:session): session closed for user root
+Aug 30 12:09:26 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/sbin/ifconfig eth0 192.168.100.20 netmask 255.255.255.0 up
+Aug 30 12:09:26 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+Aug 30 12:09:26 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+Aug 30 12:17:01 metasploitable CRON[4713]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 12:17:01 metasploitable CRON[4713]: pam_unix(cron:session): session closed for user root
+Aug 30 12:39:01 metasploitable CRON[4775]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 12:39:01 metasploitable CRON[4775]: pam_unix(cron:session): session closed for user root
+Aug 30 12:59:19 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/usr/bin/nano /etc/network/interfaces
+Aug 30 12:59:19 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+Aug 30 12:59:19 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+Aug 30 13:09:01 metasploitable CRON[4852]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 13:09:01 metasploitable CRON[4852]: pam_unix(cron:session): session closed for user root
+Aug 30 13:10:47 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/etc/init.d/networking restart
+Aug 30 13:10:47 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+Aug 30 13:10:47 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+Aug 30 13:17:01 metasploitable CRON[4899]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 13:17:01 metasploitable CRON[4899]: pam_unix(cron:session): session closed for user root
+Aug 30 13:17:32 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/usr/bin/nano /etc/network/interfaces
+Aug 30 13:17:32 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+Aug 30 13:17:32 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+Aug 30 13:20:12 metasploitable sudo: msfadmin : TTY=tty1 ; PWD=/home/msfadmin ; USER=root ; COMMAND=/etc/init.d/networking restart
+Aug 30 13:20:12 metasploitable sudo: pam_unix(sudo:session): session opened for user root by msfadmin(uid=0)
+Aug 30 13:20:12 metasploitable sudo: pam_unix(sudo:session): session closed for user root
+Aug 30 13:20:12 metasploitable sshd[4063]: Received SIGHUP; restarting.
+Aug 30 13:20:12 metasploitable sshd[4970]: Server listening on :: port 22.
+Aug 30 13:20:12 metasploitable sshd[4970]: error: Bind to port 22 on 0.0.0.0 failed: Address already in use.
+Aug 30 13:39:01 metasploitable CRON[5057]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 13:39:01 metasploitable CRON[5057]: pam_unix(cron:session): session closed for user root
+Aug 30 14:09:01 metasploitable CRON[5135]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 14:09:01 metasploitable CRON[5135]: pam_unix(cron:session): session closed for user root
+Aug 30 14:17:01 metasploitable CRON[5164]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 14:17:01 metasploitable CRON[5164]: pam_unix(cron:session): session closed for user root
+Aug 30 14:22:51 metasploitable sshd[5314]: Bad protocol version identification '\026\003\001' from 192.168.56.101
+Aug 30 14:22:51 metasploitable sshd[5315]: Bad protocol version identification '\026\003' from 192.168.56.101
+Aug 30 14:22:51 metasploitable sshd[5316]: Did not receive identification string from 192.168.56.101
+Aug 30 14:22:51 metasploitable sshd[5317]: Bad protocol version identification '\026\003\001' from 192.168.56.101
+Aug 30 14:22:51 metasploitable sshd[5318]: Bad protocol version identification '\026\003\001\002' from 192.168.56.101
+Aug 30 14:22:51 metasploitable sshd[5319]: Bad protocol version identification '\026\003\001' from 192.168.56.101
+Aug 30 14:22:51 metasploitable sshd[5320]: Bad protocol version identification '\026\003\001\002\267\001' from 192.168.56.101
+Aug 30 14:22:51 metasploitable sshd[5321]: Bad protocol version identification '\026\003' from 192.168.56.101
+Aug 30 14:22:56 metasploitable sshd[5322]: Did not receive identification string from 192.168.56.101
+Aug 30 14:22:57 metasploitable sshd[5325]: Did not receive identification string from 192.168.56.101
+Aug 30 14:24:11 metasploitable sshd[5487]: Did not receive identification string from 192.168.56.101
+Aug 30 14:25:01 metasploitable rlogind[5518]: Connection from 192.168.56.101 on illegal port
+Aug 30 14:35:57 metasploitable sshd[5743]: Bad protocol version identification '\026\003\001' from 192.168.56.101
+Aug 30 14:35:57 metasploitable sshd[5744]: Bad protocol version identification '\026\003' from 192.168.56.101
+Aug 30 14:35:57 metasploitable sshd[5745]: Did not receive identification string from 192.168.56.101
+Aug 30 14:35:57 metasploitable sshd[5746]: Bad protocol version identification '\026\003\001' from 192.168.56.101
+Aug 30 14:35:57 metasploitable sshd[5747]: Bad protocol version identification '\026\003\001\002' from 192.168.56.101
+Aug 30 14:35:57 metasploitable sshd[5748]: Bad protocol version identification '\026\003\001' from 192.168.56.101
+Aug 30 14:35:57 metasploitable sshd[5749]: Bad protocol version identification '\026\003\001\002\267\001' from 192.168.56.101
+Aug 30 14:35:57 metasploitable sshd[5750]: Bad protocol version identification '\026\003' from 192.168.56.101
+Aug 30 14:36:02 metasploitable sshd[5751]: Did not receive identification string from 192.168.56.101
+Aug 30 14:36:03 metasploitable sshd[5754]: Did not receive identification string from 192.168.56.101
+Aug 30 14:37:17 metasploitable sshd[5912]: Did not receive identification string from 192.168.56.101
+Aug 30 14:38:06 metasploitable rlogind[5944]: Connection from 192.168.56.101 on illegal port
+Aug 30 14:38:56 metasploitable rlogind[5975]: Connection from 192.168.56.101 on illegal port
+Aug 30 14:38:56 metasploitable rlogind[5973]: Connection from 192.168.56.101 on illegal port
+Aug 30 14:39:01 metasploitable CRON[5985]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 14:39:01 metasploitable CRON[5985]: pam_unix(cron:session): session closed for user root
+Aug 30 14:43:17 metasploitable sshd[6725]: Invalid user  from 192.168.56.101
+Aug 30 14:43:17 metasploitable sshd[6725]: Failed none for invalid user  from 192.168.56.101 port 33564 ssh2
+Aug 30 14:43:17 metasploitable sshd[6732]: Protocol major versions differ for 192.168.56.101: SSH-2.0-OpenSSH_4.7p1 Debian-8ubuntu1 vs. SSH-9.9-SSH-2.0-TenableRocks
+Aug 30 14:43:18 metasploitable sshd[6733]: Protocol major versions differ for 192.168.56.101: SSH-2.0-OpenSSH_4.7p1 Debian-8ubuntu1 vs. SSH-1.33-SSH-2.0-TenableRocks
+Aug 30 14:43:19 metasploitable sshd[6734]: Protocol major versions differ for 192.168.56.101: SSH-2.0-OpenSSH_4.7p1 Debian-8ubuntu1 vs. SSH-1.5-SSH-2.0-TenableRocks
+Aug 30 14:43:30 metasploitable sshd[6739]: Invalid user nessus from 192.168.56.101
+Aug 30 14:43:30 metasploitable sshd[6741]: Invalid user nessus from 192.168.56.101
+Aug 30 14:43:30 metasploitable sshd[6745]: Invalid user ${jndi from 192.168.56.101
+Aug 30 14:43:30 metasploitable sshd[6745]: Failed none for invalid user ${jndi from 192.168.56.101 port 44400 ssh2
+Aug 30 14:43:30 metasploitable sshd[6745]: pam_unix(sshd:auth): check pass; user unknown
+Aug 30 14:43:30 metasploitable sshd[6745]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101 
+Aug 30 14:43:32 metasploitable sshd[6745]: Failed password for invalid user ${jndi from 192.168.56.101 port 44400 ssh2
+Aug 30 14:43:47 metasploitable rlogind[6765]: pam_rhosts_auth(rlogin:auth): user root has a `+' user entry
+Aug 30 14:43:47 metasploitable rlogind[6765]: pam_rhosts_auth(rlogin:auth): allowed to root@192.168.56.101 as root
+Aug 30 14:43:47 metasploitable login[6771]: pam_unix(login:session): session opened for user root by (uid=0)
+Aug 30 14:43:47 metasploitable login[6772]: ROOT LOGIN  on 'pts/3' from '192.168.56.101'
+Aug 30 14:44:02 metasploitable sshd[6790]: Did not receive identification string from 192.168.56.101
+Aug 30 14:44:46 metasploitable rlogind[6805]: pam_unix(rlogin:auth): bad username [-froot]
+Aug 30 14:44:46 metasploitable rlogind[6805]: PAM authentication failed for in.rlogind
+Aug 30 14:44:46 metasploitable rlogind[6809]: rlogin with an option as a name!
+Aug 30 15:00:01 metasploitable rlogind[7139]: Can't get peer name of remote host: Transport endpoint is not connected
+Aug 30 15:02:01 metasploitable CRON[7153]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 15:02:01 metasploitable CRON[7153]: pam_unix(cron:session): session closed for user root
+Aug 30 15:09:01 metasploitable CRON[7174]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 15:09:01 metasploitable CRON[7174]: pam_unix(cron:session): session closed for user root
+Aug 30 15:16:03 metasploitable sshd[7224]: Did not receive identification string from 192.168.56.101
+Aug 30 15:16:19 metasploitable rlogind[7234]: Connection from 192.168.56.101 on illegal port
+Aug 30 15:16:24 metasploitable rlogind[7252]: Connection from 192.168.56.101 on illegal port
+Aug 30 15:16:29 metasploitable rlogind[7262]: Connection from 192.168.56.101 on illegal port
+Aug 30 15:16:34 metasploitable rlogind[7263]: Connection from 192.168.56.101 on illegal port
+Aug 30 15:16:39 metasploitable rlogind[7276]: Connection from 192.168.56.101 on illegal port
+Aug 30 15:16:44 metasploitable rlogind[7278]: Connection from 192.168.56.101 on illegal port
+Aug 30 15:17:01 metasploitable CRON[7284]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 15:17:01 metasploitable CRON[7284]: pam_unix(cron:session): session closed for user root
+Aug 30 15:39:01 metasploitable CRON[7335]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 15:39:01 metasploitable CRON[7335]: pam_unix(cron:session): session closed for user root
+Aug 30 16:00:03 metasploitable sshd[7397]: Accepted password for msfadmin from 192.168.56.101 port 43248 ssh2
+Aug 30 16:00:03 metasploitable sshd[7405]: pam_unix(sshd:session): session opened for user msfadmin by (uid=0)
+Aug 30 16:05:35 metasploitable sshd[7405]: Received disconnect from 192.168.56.101: 11: disconnected by user
+Aug 30 16:05:35 metasploitable sshd[7405]: pam_unix(sshd:session): session closed for user msfadmin
+Aug 30 16:06:12 metasploitable sshd[7420]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=msfadmin
+Aug 30 16:06:15 metasploitable sshd[7420]: Failed password for msfadmin from 192.168.56.101 port 48730 ssh2
+Aug 30 16:07:08 metasploitable sshd[7420]: Failed password for msfadmin from 192.168.56.101 port 48730 ssh2
+Aug 30 16:07:34 metasploitable sshd[7420]: Accepted password for msfadmin from 192.168.56.101 port 48730 ssh2
+Aug 30 16:07:34 metasploitable sshd[7424]: pam_unix(sshd:session): session opened for user msfadmin by (uid=0)
+Aug 30 16:09:01 metasploitable CRON[7453]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 16:09:01 metasploitable CRON[7453]: pam_unix(cron:session): session closed for user root
+Aug 30 16:17:01 metasploitable CRON[7480]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 16:17:01 metasploitable CRON[7480]: pam_unix(cron:session): session closed for user root
+Aug 30 16:17:36 metasploitable sshd[7424]: Received disconnect from 192.168.56.101: 11: disconnected by user
+Aug 30 16:17:36 metasploitable sshd[7424]: pam_unix(sshd:session): session closed for user msfadmin
+Aug 30 16:24:24 metasploitable sshd[7503]: Accepted password for msfadmin from 192.168.56.101 port 53016 ssh2
+Aug 30 16:24:24 metasploitable sshd[7505]: pam_unix(sshd:session): session opened for user msfadmin by (uid=0)
+Aug 30 16:27:37 metasploitable sshd[7505]: Received disconnect from 192.168.56.101: 11: disconnected by user
+Aug 30 16:27:37 metasploitable sshd[7505]: pam_unix(sshd:session): session closed for user msfadmin
+Aug 30 16:30:56 metasploitable login[3938]: pam_unix(login:session): session opened for user msfadmin by LOGIN(uid=0)
+Aug 30 16:34:12 metasploitable sshd[7535]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=msfadmin
+Aug 30 16:34:14 metasploitable sshd[7535]: Failed password for msfadmin from 192.168.56.101 port 42070 ssh2
+Aug 30 16:34:21 metasploitable last message repeated 3 times
+Aug 30 16:34:21 metasploitable sshd[7535]: PAM 3 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.101  user=msfadmin
+Aug 30 16:34:21 metasploitable sshd[7535]: PAM service(sshd) ignoring max retries; 4 > 3
+Aug 30 16:34:31 metasploitable sshd[7537]: Accepted password for msfadmin from 192.168.56.101 port 37594 ssh2
+Aug 30 16:34:31 metasploitable sshd[7539]: pam_unix(sshd:session): session opened for user msfadmin by (uid=0)
+Aug 30 16:34:31 metasploitable sshd[7539]: Received disconnect from 192.168.56.101: 11: 
+Aug 30 16:34:31 metasploitable sshd[7539]: pam_unix(sshd:session): session closed for user msfadmin
+Aug 30 16:39:01 metasploitable CRON[7550]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 16:39:01 metasploitable CRON[7550]: pam_unix(cron:session): session closed for user root
+Aug 30 17:09:01 metasploitable CRON[7648]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 17:09:01 metasploitable CRON[7648]: pam_unix(cron:session): session closed for user root
+Aug 30 17:09:38 metasploitable sshd[7661]: Accepted password for msfadmin from 192.168.56.102 port 49348 ssh2
+Aug 30 17:09:38 metasploitable sshd[7663]: pam_unix(sshd:session): session opened for user msfadmin by (uid=0)
+Aug 30 17:17:02 metasploitable CRON[7687]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 17:17:02 metasploitable CRON[7687]: pam_unix(cron:session): session closed for user root
+Aug 30 17:39:00 metasploitable CRON[7755]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 17:39:01 metasploitable CRON[7755]: pam_unix(cron:session): session closed for user root
+Aug 30 18:09:01 metasploitable CRON[7841]: pam_unix(cron:session): session opened for user root by (uid=0)
+Aug 30 18:09:01 metasploitable CRON[7841]: pam_unix(cron:session): session closed for user root
+Aug 30 18:16:02 metasploitable sshd[7892]: Accepted password for msfadmin from 192.168.56.101 port 44888 ssh2
+Aug 30 18:16:02 metasploitable sshd[7894]: pam_unix(sshd:session): session opened for user msfadmin by (uid=0)
+Aug 30 18:16:02 metasploitable sshd[7894]: subsystem request for sftp

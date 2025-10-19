@@ -1,0 +1,464 @@
+Asset,IP Address,Vulnerability (Title),CVE,CVSS_Base,Severity,Exploit Available,Asset Criticality,Recommended Fix,Notes,Risk_Score,CVSS_num
+192.168.56.102,192.168.56.102,Canonical Ubuntu Linux SEoL (8.04.x),,10,Critical,"
+  OS                                     : Ubuntu Linux 8.04
+  Security End of Life                   : May 9, 2013
+  Time since Security End of Life (Est.) : >= 12 years
+",Medium,Upgrade to a version of Canonical Ubuntu Linux that is currently supported.,"
+  OS                                     : Ubuntu Linux 8.04
+  Security End of Life                   : May 9, 2013
+  Time since Security End of Life (Est.) : >= 12 years
+",10.0,10.0
+192.168.56.102,192.168.56.102,Debian OpenSSH/OpenSSL Package Random Number Generator Weakness (SSL check),CVE-2008-0166,10,Critical,,Medium,"Consider all cryptographic material generated on the remote host to be
+guessable.  In particuliar, all SSH, SSL and OpenVPN key material should
+be re-generated.",,10.0,10.0
+192.168.56.102,192.168.56.102,Bind Shell Backdoor Detection,,10,Critical,"
+Nessus was able to execute the command ""id"" using the
+following request :
+
+
+
+This produced the following truncated output (limited to 10 lines) :
+------------------------------ snip ------------------------------
+root@metasploitable:/# uid=0(root) gid=0(root) groups=0(root)
+root@metasploitable:/#
+
+------------------------------ snip ------------------------------
+",Medium,"Verify if the remote host has been compromised, and reinstall the
+system if necessary.","
+Nessus was able to execute the command ""id"" using the
+following request :
+
+
+
+This produced the following truncated output (limited to 10 lines) :
+------------------------------ snip ------------------------------
+root@metasploitable:/# uid=0(root) gid=0(root) groups=0(root)
+root@metasploitable:/#
+
+------------------------------ snip ------------------------------
+",10.0,10.0
+192.168.56.102,192.168.56.102,Debian OpenSSH/OpenSSL Package Random Number Generator Weakness,CVE-2008-0166,10,Critical,,Medium,"Consider all cryptographic material generated on the remote host
+to be guessable. In particuliar, all SSH, SSL and OpenVPN key
+material should be re-generated.",,10.0,10.0
+192.168.56.102,192.168.56.102,Debian OpenSSH/OpenSSL Package Random Number Generator Weakness (SSL check),CVE-2008-0166,10,Critical,,Medium,"Consider all cryptographic material generated on the remote host to be
+guessable.  In particuliar, all SSH, SSL and OpenVPN key material should
+be re-generated.",,10.0,10.0
+192.168.56.102,192.168.56.102,SSL Version 2 and 3 Protocol Detection,,10,Critical,"
+- SSLv2 is enabled and the server supports at least one cipher.
+
+  Low Strength Ciphers (<= 64-bit key)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    EXP-RC2-CBC-MD5                                RSA(512)      RSA      RC2-CBC(40)            MD5       export
+    EXP-RC4-MD5                                    RSA(512)      RSA      RC4(40)                MD5       export
+
+  Medium Strength Ciphers (> 64-bit and < 112-bit key, or 3DES)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    DES-CBC3-MD5                                   RSA           RSA      3DES-CBC(168)          MD5
+
+  High Strength Ciphers (>= 112-bit key)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    RC4-MD5                                        RSA           RSA      RC4(128)               MD5
+
+The fields above are :
+
+  {Tenable ciphername}
+  {Cipher ID code}
+  Kex={key exchange}
+  Auth={authentication}
+  Encrypt={symmetric encryption method}
+  MAC={message authentication code}
+  {export flag}
+
+- SSLv3 is enabled and the server supports at least one cipher.
+	Explanation: TLS 1.0 and SSL 3.0 cipher suites may be used with SSLv3
+
+
+  Low Strength Ciphers (<= 64-bit key)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    EXP-EDH-RSA-DES-CBC-SHA                        DH(512)       RSA      DES-CBC(40)            SHA1      export
+    EDH-RSA-DES-CBC-SHA                            DH            RSA      DES-CBC(56)            SHA1
+    EXP-ADH-DES-CBC-SHA                            DH(512)       None     DES-CBC(40)            SHA1      export
+    EXP-ADH-RC4-MD5                                DH(512)       None     RC4(40)                MD5       export
+    ADH-DES-CBC-SHA                                DH            None     DES-CBC(56)            SHA1
+    EXP-DES-CBC-SHA                                RSA(512)      RSA      DES-CBC(40)            SHA1      export
+    EXP-RC2-CBC-MD5                                RSA(512)      RSA      RC2-CBC(40)            MD5       export
+    EXP-RC4-MD5                                    RSA(512)      RSA      RC4(40)                MD5       export
+    DES-CBC-SHA                                    RSA           RSA      DES-CBC(56)            SHA1
+
+  Medium Strength Ciphers (> 64-bit and < 112-bit key, or 3DES)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    EDH-RSA-DES-CBC3-SHA                           DH            RSA      3DES-CBC(168)          SHA1
+    ADH-DES-CBC3-SHA                               DH            None     3DES-CBC(168)          SHA1
+    DES-CBC3-SHA                                   RSA           RSA      3DES-CBC(168)          SHA1
+
+  High Strength Ciphers (>= 112-bit key)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    DHE-RSA-AES128-SHA                             DH            RSA      AES-CBC(128)           SHA1
+    DHE-RSA-AES256-SHA                             DH            RSA      AES-CBC(256)           SHA1
+    ADH-AES128-SHA                                 DH            None     AES-CBC(128)           SHA1
+    ADH-AES256-SHA                                 DH            None     AES-CBC(256)           SHA1
+    ADH-RC4-MD5                                    DH            None     RC4(128)               MD5
+    AES128-SHA                                     RSA           RSA      AES-CBC(128)           SHA1
+    AES256-SHA                                     RSA           RSA      AES-CBC(256)           SHA1
+    RC4-MD5                                        RSA           RSA      RC4(128)               MD5
+    RC4-SHA                                        RSA           RSA      RC4(128)               SHA1
+
+The fields above are :
+
+  {Tenable ciphername}
+  {Cipher ID code}
+  Kex={key exchange}
+  Auth={authentication}
+  Encrypt={symmetric encryption method}
+  MAC={message authentication code}
+  {export flag}
+",Medium,"Consult the application's documentation to disable SSL 2.0 and 3.0.
+Use TLS 1.2 (with approved cipher suites) or higher instead.","
+- SSLv2 is enabled and the server supports at least one cipher.
+
+  Low Strength Ciphers (<= 64-bit key)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    EXP-RC2-CBC-MD5                                RSA(512)      RSA      RC2-CBC(40)            MD5       export
+    EXP-RC4-MD5                                    RSA(512)      RSA      RC4(40)                MD5       export
+
+  Medium Strength Ciphers (> 64-bit and < 112-bit key, or 3DES)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    DES-CBC3-MD5                                   RSA           RSA      3DES-CBC(168)          MD5
+
+  High Strength Ciphers (>= 112-bit key)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    RC4-MD5                                        RSA           RSA      RC4(128)               MD5
+
+The fields above are :
+
+  {Tenable ciphername}
+  {Cipher ID code}
+  Kex={key exchange}
+  Auth={authentication}
+  Encrypt={symmetric encryption method}
+  MAC={message authentication code}
+  {export flag}
+
+- SSLv3 is enabled and the server supports at least one cipher.
+	Explanation: TLS 1.0 and SSL 3.0 cipher suites may be used with SSLv3
+
+
+  Low Strength Ciphers (<= 64-bit key)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    EXP-EDH-RSA-DES-CBC-SHA                        DH(512)       RSA      DES-CBC(40)            SHA1      export
+    EDH-RSA-DES-CBC-SHA                            DH            RSA      DES-CBC(56)            SHA1
+    EXP-ADH-DES-CBC-SHA                            DH(512)       None     DES-CBC(40)            SHA1      export
+    EXP-ADH-RC4-MD5                                DH(512)       None     RC4(40)                MD5       export
+    ADH-DES-CBC-SHA                                DH            None     DES-CBC(56)            SHA1
+    EXP-DES-CBC-SHA                                RSA(512)      RSA      DES-CBC(40)            SHA1      export
+    EXP-RC2-CBC-MD5                                RSA(512)      RSA      RC2-CBC(40)            MD5       export
+    EXP-RC4-MD5                                    RSA(512)      RSA      RC4(40)                MD5       export
+    DES-CBC-SHA                                    RSA           RSA      DES-CBC(56)            SHA1
+
+  Medium Strength Ciphers (> 64-bit and < 112-bit key, or 3DES)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    EDH-RSA-DES-CBC3-SHA                           DH            RSA      3DES-CBC(168)          SHA1
+    ADH-DES-CBC3-SHA                               DH            None     3DES-CBC(168)          SHA1
+    DES-CBC3-SHA                                   RSA           RSA      3DES-CBC(168)          SHA1
+
+  High Strength Ciphers (>= 112-bit key)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    DHE-RSA-AES128-SHA                             DH            RSA      AES-CBC(128)           SHA1
+    DHE-RSA-AES256-SHA                             DH            RSA      AES-CBC(256)           SHA1
+    ADH-AES128-SHA                                 DH            None     AES-CBC(128)           SHA1
+    ADH-AES256-SHA                                 DH            None     AES-CBC(256)           SHA1
+    ADH-RC4-MD5                                    DH            None     RC4(128)               MD5
+    AES128-SHA                                     RSA           RSA      AES-CBC(128)           SHA1
+    AES256-SHA                                     RSA           RSA      AES-CBC(256)           SHA1
+    RC4-MD5                                        RSA           RSA      RC4(128)               MD5
+    RC4-SHA                                        RSA           RSA      RC4(128)               SHA1
+
+The fields above are :
+
+  {Tenable ciphername}
+  {Cipher ID code}
+  Kex={key exchange}
+  Auth={authentication}
+  Encrypt={symmetric encryption method}
+  MAC={message authentication code}
+  {export flag}
+",10.0,10.0
+192.168.56.102,192.168.56.102,SSL Version 2 and 3 Protocol Detection,,10,Critical,"
+- SSLv3 is enabled and the server supports at least one cipher.
+	Explanation: TLS 1.0 and SSL 3.0 cipher suites may be used with SSLv3
+
+
+  Medium Strength Ciphers (> 64-bit and < 112-bit key, or 3DES)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    EDH-RSA-DES-CBC3-SHA                           DH            RSA      3DES-CBC(168)          SHA1
+    DES-CBC3-SHA                                   RSA           RSA      3DES-CBC(168)          SHA1
+
+  High Strength Ciphers (>= 112-bit key)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    DHE-RSA-AES128-SHA                             DH            RSA      AES-CBC(128)           SHA1
+    DHE-RSA-AES256-SHA                             DH            RSA      AES-CBC(256)           SHA1
+    AES128-SHA                                     RSA           RSA      AES-CBC(128)           SHA1
+    AES256-SHA                                     RSA           RSA      AES-CBC(256)           SHA1
+    RC4-SHA                                        RSA           RSA      RC4(128)               SHA1
+
+The fields above are :
+
+  {Tenable ciphername}
+  {Cipher ID code}
+  Kex={key exchange}
+  Auth={authentication}
+  Encrypt={symmetric encryption method}
+  MAC={message authentication code}
+  {export flag}
+",Medium,"Consult the application's documentation to disable SSL 2.0 and 3.0.
+Use TLS 1.2 (with approved cipher suites) or higher instead.","
+- SSLv3 is enabled and the server supports at least one cipher.
+	Explanation: TLS 1.0 and SSL 3.0 cipher suites may be used with SSLv3
+
+
+  Medium Strength Ciphers (> 64-bit and < 112-bit key, or 3DES)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    EDH-RSA-DES-CBC3-SHA                           DH            RSA      3DES-CBC(168)          SHA1
+    DES-CBC3-SHA                                   RSA           RSA      3DES-CBC(168)          SHA1
+
+  High Strength Ciphers (>= 112-bit key)
+
+    Name                          Code             KEX           Auth     Encryption             MAC
+    ----------------------        ----------       ---           ----     ---------------------  ---
+    DHE-RSA-AES128-SHA                             DH            RSA      AES-CBC(128)           SHA1
+    DHE-RSA-AES256-SHA                             DH            RSA      AES-CBC(256)           SHA1
+    AES128-SHA                                     RSA           RSA      AES-CBC(128)           SHA1
+    AES256-SHA                                     RSA           RSA      AES-CBC(256)           SHA1
+    RC4-SHA                                        RSA           RSA      RC4(128)               SHA1
+
+The fields above are :
+
+  {Tenable ciphername}
+  {Cipher ID code}
+  Kex={key exchange}
+  Auth={authentication}
+  Encrypt={symmetric encryption method}
+  MAC={message authentication code}
+  {export flag}
+",10.0,10.0
+192.168.56.102,192.168.56.102,VNC Server 'password' Password,,10,Critical,"
+Nessus logged in using a password of ""password"".
+",Medium,Secure the VNC service with a strong password.,"
+Nessus logged in using a password of ""password"".
+",10.0,10.0
+192.168.56.102,192.168.56.102,Apache Tomcat AJP Connector Request Injection (Ghostcat),CVE-2020-1745,7.5,Critical,"
+Nessus was able to exploit the issue using the following request :
+
+0x0000:  02 02 00 08 48 54 54 50 2F 31 2E 31 00 00 0F 2F    ....HTTP/1.1.../
+0x0010:  61 73 64 66 2F 78 78 78 78 78 2E 6A 73 70 00 00    asdf/xxxxx.jsp..
+0x0020:  09 6C 6F 63 61 6C 68 6F 73 74 00 FF FF 00 09 6C    .localhost.....l
+0x0030:  6F 63 61 6C 68 6F 73 74 00 00 50 00 00 09 A0 06    ocalhost..P.....
+0x0040:  00 0A 6B 65 65 70 2D 61 6C 69 76 65 00 00 0F 41    ..keep-alive...A
+0x0050:  63 63 65 70 74 2D 4C 61 6E 67 75 61 67 65 00 00    ccept-Language..
+0x0060:  0E 65 6E 2D 55 53 2C 65 6E 3B 71 3D 30 2E 35 00    .en-US,en;q=0.5.
+0x0070:  A0 08 00 01 30 00 00 0F 41 63 63 65 70 74 2D 45    ....0...Accept-E
+0x0080:  6E 63 6F 64 69 6E 67 00 00 13 67 7A 69 70 2C 20    ncoding...gzip, 
+0x0090:  64 65 66 6C 61 74 65 2C 20 73 64 63 68 00 00 0D    deflate, sdch...
+0x00A0:  43 61 63 68 65 2D 43 6F 6E 74 72 6F 6C 00 00 09    Cache-Control...
+0x00B0:  6D 61 78 2D 61 67 65 3D 30 00 A0 0E 00 07 4D 6F    max-age=0.....Mo
+0x00C0:  7A 69 6C 6C 61 00 00 19 55 70 67 72 61 64 65 2D    zilla...Upgrade-
+0x00D0:  49 6E 73 65 63 75 72 65 2D 52 65 71 75 65 73 74    Insecure-Request
+0x00E0:  73 00 00 01 31 00 A0 01 00 09 74 65 78 74 2F 68    s...1.....text/h
+0x00F0:  74 6D 6C 00 A0 0B 00 09 6C 6F 63 61 6C 68 6F 73    tml.....localhos
+0x0100:  74 00 0A 00 21 6A 61 76 61 78 2E 73 65 72 76 6C    t...!javax.servl
+0x0110:  65 74 2E 69 6E 63 6C 75 64 65 2E 72 65 71 75 65    et.include.reque
+0x0120:  73 74 5F 75 72 69 00 00 01 31 00 0A 00 1F 6A 61    st_uri...1....ja
+0x0130:  76 61 78 2E 73 65 72 76 6C 65 74 2E 69 6E 63 6C    vax.servlet.incl
+0x0140:  75 64 65 2E 70 61 74 68 5F 69 6E 66 6F 00 00 10    ude.path_info...
+0x0150:  2F 57 45 42 2D 49 4E 46 2F 77 65 62 2E 78 6D 6C    /WEB-INF/web.xml
+0x0160:  00 0A 00 22 6A 61 76 61 78 2E 73 65 72 76 6C 65    ...""javax.servle
+0x0170:  74 2E 69 6E 63 6C 75 64 65 2E 73 65 72 76 6C 65    t.include.servle
+0x0180:  74 5F 70 61 74 68 00 00 00 00 FF                   t_path.....     
+
+
+
+This produced the following truncated output (limited to 10 lines) :
+------------------------------ snip ------------------------------
+...<?xml version=""1.0"" encoding=""ISO-8859-1""?>
+<!--
+Licensed to the Apache Software Foundation (ASF) under one or more
+contributor license agreements.  See the NOTICE file distributed with
+this work for additional information regarding copyright ownership.
+The ASF licenses this file to You under the Apache License, Version 2.0
+(the ""License""); you may not use this file except in compliance with
+the License.  You may obtain a copy of the License at
+
+http://www.apache.org/licenses/LICENSE-2.0
+[...]
+
+------------------------------ snip ------------------------------
+",Medium,"Update the AJP configuration to require authorization and/or upgrade the Tomcat server to 7.0.100, 8.5.51, 9.0.31 or later.","
+Nessus was able to exploit the issue using the following request :
+
+0x0000:  02 02 00 08 48 54 54 50 2F 31 2E 31 00 00 0F 2F    ....HTTP/1.1.../
+0x0010:  61 73 64 66 2F 78 78 78 78 78 2E 6A 73 70 00 00    asdf/xxxxx.jsp..
+0x0020:  09 6C 6F 63 61 6C 68 6F 73 74 00 FF FF 00 09 6C    .localhost.....l
+0x0030:  6F 63 61 6C 68 6F 73 74 00 00 50 00 00 09 A0 06    ocalhost..P.....
+0x0040:  00 0A 6B 65 65 70 2D 61 6C 69 76 65 00 00 0F 41    ..keep-alive...A
+0x0050:  63 63 65 70 74 2D 4C 61 6E 67 75 61 67 65 00 00    ccept-Language..
+0x0060:  0E 65 6E 2D 55 53 2C 65 6E 3B 71 3D 30 2E 35 00    .en-US,en;q=0.5.
+0x0070:  A0 08 00 01 30 00 00 0F 41 63 63 65 70 74 2D 45    ....0...Accept-E
+0x0080:  6E 63 6F 64 69 6E 67 00 00 13 67 7A 69 70 2C 20    ncoding...gzip, 
+0x0090:  64 65 66 6C 61 74 65 2C 20 73 64 63 68 00 00 0D    deflate, sdch...
+0x00A0:  43 61 63 68 65 2D 43 6F 6E 74 72 6F 6C 00 00 09    Cache-Control...
+0x00B0:  6D 61 78 2D 61 67 65 3D 30 00 A0 0E 00 07 4D 6F    max-age=0.....Mo
+0x00C0:  7A 69 6C 6C 61 00 00 19 55 70 67 72 61 64 65 2D    zilla...Upgrade-
+0x00D0:  49 6E 73 65 63 75 72 65 2D 52 65 71 75 65 73 74    Insecure-Request
+0x00E0:  73 00 00 01 31 00 A0 01 00 09 74 65 78 74 2F 68    s...1.....text/h
+0x00F0:  74 6D 6C 00 A0 0B 00 09 6C 6F 63 61 6C 68 6F 73    tml.....localhos
+0x0100:  74 00 0A 00 21 6A 61 76 61 78 2E 73 65 72 76 6C    t...!javax.servl
+0x0110:  65 74 2E 69 6E 63 6C 75 64 65 2E 72 65 71 75 65    et.include.reque
+0x0120:  73 74 5F 75 72 69 00 00 01 31 00 0A 00 1F 6A 61    st_uri...1....ja
+0x0130:  76 61 78 2E 73 65 72 76 6C 65 74 2E 69 6E 63 6C    vax.servlet.incl
+0x0140:  75 64 65 2E 70 61 74 68 5F 69 6E 66 6F 00 00 10    ude.path_info...
+0x0150:  2F 57 45 42 2D 49 4E 46 2F 77 65 62 2E 78 6D 6C    /WEB-INF/web.xml
+0x0160:  00 0A 00 22 6A 61 76 61 78 2E 73 65 72 76 6C 65    ...""javax.servle
+0x0170:  74 2E 69 6E 63 6C 75 64 65 2E 73 65 72 76 6C 65    t.include.servle
+0x0180:  74 5F 70 61 74 68 00 00 00 00 FF                   t_path.....     
+
+
+
+This produced the following truncated output (limited to 10 lines) :
+------------------------------ snip ------------------------------
+...<?xml version=""1.0"" encoding=""ISO-8859-1""?>
+<!--
+Licensed to the Apache Software Foundation (ASF) under one or more
+contributor license agreements.  See the NOTICE file distributed with
+this work for additional information regarding copyright ownership.
+The ASF licenses this file to You under the Apache License, Version 2.0
+(the ""License""); you may not use this file except in compliance with
+the License.  You may obtain a copy of the License at
+
+http://www.apache.org/licenses/LICENSE-2.0
+[...]
+
+------------------------------ snip ------------------------------
+",7.5,7.5
+192.168.56.102,192.168.56.102,Apache Tomcat AJP Connector Request Injection (Ghostcat),CVE-2020-1938,7.5,Critical,"
+Nessus was able to exploit the issue using the following request :
+
+0x0000:  02 02 00 08 48 54 54 50 2F 31 2E 31 00 00 0F 2F    ....HTTP/1.1.../
+0x0010:  61 73 64 66 2F 78 78 78 78 78 2E 6A 73 70 00 00    asdf/xxxxx.jsp..
+0x0020:  09 6C 6F 63 61 6C 68 6F 73 74 00 FF FF 00 09 6C    .localhost.....l
+0x0030:  6F 63 61 6C 68 6F 73 74 00 00 50 00 00 09 A0 06    ocalhost..P.....
+0x0040:  00 0A 6B 65 65 70 2D 61 6C 69 76 65 00 00 0F 41    ..keep-alive...A
+0x0050:  63 63 65 70 74 2D 4C 61 6E 67 75 61 67 65 00 00    ccept-Language..
+0x0060:  0E 65 6E 2D 55 53 2C 65 6E 3B 71 3D 30 2E 35 00    .en-US,en;q=0.5.
+0x0070:  A0 08 00 01 30 00 00 0F 41 63 63 65 70 74 2D 45    ....0...Accept-E
+0x0080:  6E 63 6F 64 69 6E 67 00 00 13 67 7A 69 70 2C 20    ncoding...gzip, 
+0x0090:  64 65 66 6C 61 74 65 2C 20 73 64 63 68 00 00 0D    deflate, sdch...
+0x00A0:  43 61 63 68 65 2D 43 6F 6E 74 72 6F 6C 00 00 09    Cache-Control...
+0x00B0:  6D 61 78 2D 61 67 65 3D 30 00 A0 0E 00 07 4D 6F    max-age=0.....Mo
+0x00C0:  7A 69 6C 6C 61 00 00 19 55 70 67 72 61 64 65 2D    zilla...Upgrade-
+0x00D0:  49 6E 73 65 63 75 72 65 2D 52 65 71 75 65 73 74    Insecure-Request
+0x00E0:  73 00 00 01 31 00 A0 01 00 09 74 65 78 74 2F 68    s...1.....text/h
+0x00F0:  74 6D 6C 00 A0 0B 00 09 6C 6F 63 61 6C 68 6F 73    tml.....localhos
+0x0100:  74 00 0A 00 21 6A 61 76 61 78 2E 73 65 72 76 6C    t...!javax.servl
+0x0110:  65 74 2E 69 6E 63 6C 75 64 65 2E 72 65 71 75 65    et.include.reque
+0x0120:  73 74 5F 75 72 69 00 00 01 31 00 0A 00 1F 6A 61    st_uri...1....ja
+0x0130:  76 61 78 2E 73 65 72 76 6C 65 74 2E 69 6E 63 6C    vax.servlet.incl
+0x0140:  75 64 65 2E 70 61 74 68 5F 69 6E 66 6F 00 00 10    ude.path_info...
+0x0150:  2F 57 45 42 2D 49 4E 46 2F 77 65 62 2E 78 6D 6C    /WEB-INF/web.xml
+0x0160:  00 0A 00 22 6A 61 76 61 78 2E 73 65 72 76 6C 65    ...""javax.servle
+0x0170:  74 2E 69 6E 63 6C 75 64 65 2E 73 65 72 76 6C 65    t.include.servle
+0x0180:  74 5F 70 61 74 68 00 00 00 00 FF                   t_path.....     
+
+
+
+This produced the following truncated output (limited to 10 lines) :
+------------------------------ snip ------------------------------
+...<?xml version=""1.0"" encoding=""ISO-8859-1""?>
+<!--
+Licensed to the Apache Software Foundation (ASF) under one or more
+contributor license agreements.  See the NOTICE file distributed with
+this work for additional information regarding copyright ownership.
+The ASF licenses this file to You under the Apache License, Version 2.0
+(the ""License""); you may not use this file except in compliance with
+the License.  You may obtain a copy of the License at
+
+http://www.apache.org/licenses/LICENSE-2.0
+[...]
+
+------------------------------ snip ------------------------------
+",Medium,"Update the AJP configuration to require authorization and/or upgrade the Tomcat server to 7.0.100, 8.5.51, 9.0.31 or later.","
+Nessus was able to exploit the issue using the following request :
+
+0x0000:  02 02 00 08 48 54 54 50 2F 31 2E 31 00 00 0F 2F    ....HTTP/1.1.../
+0x0010:  61 73 64 66 2F 78 78 78 78 78 2E 6A 73 70 00 00    asdf/xxxxx.jsp..
+0x0020:  09 6C 6F 63 61 6C 68 6F 73 74 00 FF FF 00 09 6C    .localhost.....l
+0x0030:  6F 63 61 6C 68 6F 73 74 00 00 50 00 00 09 A0 06    ocalhost..P.....
+0x0040:  00 0A 6B 65 65 70 2D 61 6C 69 76 65 00 00 0F 41    ..keep-alive...A
+0x0050:  63 63 65 70 74 2D 4C 61 6E 67 75 61 67 65 00 00    ccept-Language..
+0x0060:  0E 65 6E 2D 55 53 2C 65 6E 3B 71 3D 30 2E 35 00    .en-US,en;q=0.5.
+0x0070:  A0 08 00 01 30 00 00 0F 41 63 63 65 70 74 2D 45    ....0...Accept-E
+0x0080:  6E 63 6F 64 69 6E 67 00 00 13 67 7A 69 70 2C 20    ncoding...gzip, 
+0x0090:  64 65 66 6C 61 74 65 2C 20 73 64 63 68 00 00 0D    deflate, sdch...
+0x00A0:  43 61 63 68 65 2D 43 6F 6E 74 72 6F 6C 00 00 09    Cache-Control...
+0x00B0:  6D 61 78 2D 61 67 65 3D 30 00 A0 0E 00 07 4D 6F    max-age=0.....Mo
+0x00C0:  7A 69 6C 6C 61 00 00 19 55 70 67 72 61 64 65 2D    zilla...Upgrade-
+0x00D0:  49 6E 73 65 63 75 72 65 2D 52 65 71 75 65 73 74    Insecure-Request
+0x00E0:  73 00 00 01 31 00 A0 01 00 09 74 65 78 74 2F 68    s...1.....text/h
+0x00F0:  74 6D 6C 00 A0 0B 00 09 6C 6F 63 61 6C 68 6F 73    tml.....localhos
+0x0100:  74 00 0A 00 21 6A 61 76 61 78 2E 73 65 72 76 6C    t...!javax.servl
+0x0110:  65 74 2E 69 6E 63 6C 75 64 65 2E 72 65 71 75 65    et.include.reque
+0x0120:  73 74 5F 75 72 69 00 00 01 31 00 0A 00 1F 6A 61    st_uri...1....ja
+0x0130:  76 61 78 2E 73 65 72 76 6C 65 74 2E 69 6E 63 6C    vax.servlet.incl
+0x0140:  75 64 65 2E 70 61 74 68 5F 69 6E 66 6F 00 00 10    ude.path_info...
+0x0150:  2F 57 45 42 2D 49 4E 46 2F 77 65 62 2E 78 6D 6C    /WEB-INF/web.xml
+0x0160:  00 0A 00 22 6A 61 76 61 78 2E 73 65 72 76 6C 65    ...""javax.servle
+0x0170:  74 2E 69 6E 63 6C 75 64 65 2E 73 65 72 76 6C 65    t.include.servle
+0x0180:  74 5F 70 61 74 68 00 00 00 00 FF                   t_path.....     
+
+
+
+This produced the following truncated output (limited to 10 lines) :
+------------------------------ snip ------------------------------
+...<?xml version=""1.0"" encoding=""ISO-8859-1""?>
+<!--
+Licensed to the Apache Software Foundation (ASF) under one or more
+contributor license agreements.  See the NOTICE file distributed with
+this work for additional information regarding copyright ownership.
+The ASF licenses this file to You under the Apache License, Version 2.0
+(the ""License""); you may not use this file except in compliance with
+the License.  You may obtain a copy of the License at
+
+http://www.apache.org/licenses/LICENSE-2.0
+[...]
+
+------------------------------ snip ------------------------------
+",7.5,7.5

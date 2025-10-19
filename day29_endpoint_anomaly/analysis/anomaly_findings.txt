@@ -1,0 +1,54 @@
+==================================================
+Day 29 – Endpoint & Anomaly Detection Findings
+==================================================
+
+ Date/Time of Lab:
+September 04, 2025 6:42 P.M.
+
+ Environment:
+- Attacker: Kali Linux (IP: 192.168.56.101)
+- Victim: Metasploitable2 (IP: 192.168.56.102)
+
+==================================================
+1. Observed Anomalies
+==================================================
+- Multiple failed SSH authentication attempts:
+  [Example log entry]:
+  "PAM 3 more authentication failures; user=msfadmin rhost=192.168.56.101"
+
+- Successful brute-force login:
+  Example log entry:
+  "Accepted password for msfadmin from 192.168.56.101 port 37594 ssh2"
+
+- Session lifecycle events:
+  "pam_unix(sshd:session): session opened for user msfadmin"
+  "pam_unix(sshd:session): session closed for user msfadmin"
+
+- Background CRON jobs for root user:
+  (Normal system noise – not malicious, but important to note.)
+
+==================================================
+2. Why These Are Suspicious
+==================================================
+- Repeated failed logins from the same remote IP → brute force behavior.
+- Eventual successful login using guessed password → attacker gained access.
+- Short-lived session open/close cycles → indicates scripted tool activity (Hydra).
+- Distinguishing between CRON noise and true anomalies demonstrates log analysis skill.
+
+==================================================
+3. Security Engineering Response (What I’d Do in Enterprise)
+==================================================
+- **Detect:** Alert on multiple failed SSH logins within a short time window.
+- **Investigate:** Correlate source IP with threat intel; confirm successful compromise.
+- **Respond:** 
+  - Isolate endpoint or block attacker IP.
+  - Rotate/reset compromised credentials.
+  - Hunt for persistence or lateral movement attempts.
+- **Report:** Document incident timeline, affected accounts, and mitigations.
+
+==================================================
+4. Lessons Learned
+==================================================
+- Brute force attempts leave clear signatures in auth logs.
+- Successful attacker logins blend in with normal session events unless correlated.
+- Need automated tools (e.g., Wazuh, SIEM, EDR) to flag anomalies at scale.

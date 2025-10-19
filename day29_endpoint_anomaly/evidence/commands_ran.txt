@@ -1,0 +1,41 @@
+==================================================
+Day 29 – Commands Ran (Evidence)
+==================================================
+
+📅 Date/Time: Sept. 4-6, 2025
+Attacker: Kali Linux (192.168.56.101)
+Victim: Metasploitable2 (192.168.56.102)
+
+--------------------------------------------------
+# Attack / Activity Generation
+hydra -l msfadmin -P ~/miniwordlist.txt ssh://192.168.56.102 -t 4 -V
+nmap -A 192.168.56.102 -oN nmap_day29.txt
+
+--------------------------------------------------
+# Log Inspection (on Metasploitable2)
+tail -n 200 /var/log/auth.log
+grep "Failed password" /var/log/auth.log | tail -n 20
+grep "Accepted password" /var/log/auth.log | tail -n 10
+
+--------------------------------------------------
+# Copy Logs to Kali (with legacy crypto flags)
+scp -oHostKeyAlgorithms=+ssh-rsa -oPubkeyAcceptedKeyTypes=+ssh-rsa \
+  msfadmin@192.168.56.102:/var/log/auth.log \
+  ~/day29_endpoint_anomaly/raw_logs/auth_day29.log
+
+scp -oHostKeyAlgorithms=+ssh-rsa -oPubkeyAcceptedKeyTypes=+ssh-rsa \
+  msfadmin@192.168.56.102:/var/log/syslog \
+  ~/day29_endpoint_anomaly/raw_logs/syslog_day29.log
+
+--------------------------------------------------
+# Evidence Validation & Integrity
+ls -lh ~/day29_endpoint_anomaly/raw_logs
+wc -l ~/day29_endpoint_anomaly/raw_logs/*.log
+grep "Failed password" ~/day29_endpoint_anomaly/raw_logs/auth_day29.log | tail -n 10
+grep "Accepted password" ~/day29_endpoint_anomaly/raw_logs/auth_day29.log | tail -n 5
+
+# Generate hashes
+sha256sum ~/day29_endpoint_anomaly/raw_logs/*.log \
+  > ~/day29_endpoint_anomaly/evidence/log_hashes.sha256
+cat ~/day29_endpoint_anomaly/evidence/log_hashes.sha256
+

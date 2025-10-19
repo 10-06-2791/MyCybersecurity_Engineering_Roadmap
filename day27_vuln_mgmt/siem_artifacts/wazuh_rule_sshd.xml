@@ -1,0 +1,9 @@
+<!-- Wazuh example: SSH brute-force rule -->
+<group name="local,sshd,bruteforce">
+  <rule id="100100" level="10">
+    <if_sid>5716</if_sid> <!-- base rule for failed ssh auth (example) -->
+    <frequency>5</frequency>
+    <timeframe>60</timeframe>
+    <description>Possible SSH brute-force - >5 failed auth attempts within 60s</description>
+  </rule>
+</group>
